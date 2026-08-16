@@ -136,6 +136,12 @@ Firefly不仅能生成视频,还能创建AI数字人。它的文字转数字人�
 
 ***
 
+## **[videos.social](https://videos.social/?utm_source=xbcwt4-best-ai-video-platforms&utm_medium=directory&utm_campaign=listing-wave-d)**
+把博客、PDF 和提示词转成可编辑的无脸视频。
+
+videos.social 适合营销和社交短视频：输入博客、PDF 或提示词，得到可编辑的脚本、分镜和配音，而不是一次锁定的重生成。
+免费 1 次渲染起步，积分包从 $10 起，1 积分 = 1 次渲染。适合先导出成片再决定是否加购。
+
 ## 常见问题
 
 **这些AI视频生成工具适合什么人使用?**
